@@ -81,7 +81,6 @@
 </div>
 <br>
 
-
 ---
 
 ### 📫 Connect with me
@@ -90,7 +89,6 @@
 [LinkedIn](https://www.linkedin.com/in/mohd-ali-dev/) · 
 [GitHub](https://github.com/Mohdali644) · 
 [Email](mailto:envied94@gmail.com)
-
 
 <br>
 <strong>Explore my other repos to see my projects in action! ⚡</strong>
