@@ -80,12 +80,13 @@
 
 ---
 
-### 📫 Connect with me
-
-[Portfolio](https://folio-eta-one.vercel.app/) · 
-[LinkedIn](https://www.linkedin.com/in/mohd-ali-dev/) · 
-[GitHub](https://github.com/Mohdali644) · 
-[Email](mailto:envied94@gmail.com)
-
-<br>
-<strong>Explore my other repos to see my projects in action! ⚡</strong>
+<div align="center">
+  <h3>📫 Connect with me</h3>
+  <p>
+    <a href="https://folio-eta-one.vercel.app/">Portfolio</a> ·
+    <a href="https://www.linkedin.com/in/mohd-ali-dev/">LinkedIn</a> ·
+    <a href="https://github.com/Mohdali644">GitHub</a> ·
+    <a href="mailto:envied94@gmail.com">Email</a>
+  </p>
+  <p><strong>Explore my other repos to see my projects in action! ⚡</strong></p>
+</div>
