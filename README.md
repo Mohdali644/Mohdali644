@@ -1,93 +1,173 @@
+<!-- HERO BANNER -->
 <div align="center">
-
-
-#  Hi, I'm Mohd Ali 
-### FRONTEND ARCHITECT | FULL-STACK EXPLORER | SYSTEMS INNOVATOR
-<br>
-
-<div align="center">
-  <a href="https://folio-eta-one.vercel.app/" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio"/></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/mohd-ali-dev/" target="_blank" style="text-decoration: none;"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-</div>
-<br>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:06B6D4&height=200&section=header&text=Mohd%20Ali&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Frontend%20Engineer%20%C2%B7%20Full-Stack%20Explorer%20%C2%B7%20Systems%20Builder&descSize=16&descAlignY=63&animation=fadeIn" alt="Mohd Ali Banner" />
 </div>
 
----
-
-### 🌐 THE TECHNICAL ARSENAL & CONNECTIVITY NEXUS 
-
-> **Operating within modern web infrastructure, this stack is curated for high scalability, predictable rendering, and resilient state management.**
-
-| DOMAIN | TECHNOLOGIES & DIRECT CHANNELS |
-| :--- | :--- |
-| **Core Languages** | <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JS"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/> |
-| **Frontend Architecture** | <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/> |
-| **Backend & DB Infrastructure** | <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white" alt="Express.js"/> <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/> |
-| **Professional Nexus & VCS** | <a href="" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <a href="https://www.linkedin.com/in/mohd-ali-973938333/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/Mohdali644" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> |
-
----
-
-### 🚀 ENTERPRISE-GRADE & LOGIC-DRIVEN ENGINEERING
-
-> Engineering is not just about writing code; it is about designing resilient systems that solve complex, real-world constraints at scale.
-
-* **EverBuy: Component-Driven E-Commerce Architecture**
-  * Engineered a scalable **React/Tailwind** SPA with zero-latency dynamic routing. Built a robust global state engine via Context API for seamless inventory persistence and custom 3D interactions.
-
-* **Whiskerverse: Data Aggregator**
-  * Constructed a highly available, API-driven platform orchestrating complex asynchronous data pipelines to deliver a real-time client experience without thread-blocking.
-
-* **Algorithmic Web Engines (Tic-Tac-Toe & Rock-Paper-Scissors)**
-  * Architected state-driven applications utilizing complex array manipulation, rigorous win-state validation algorithms, and zero-latency DOM repainting.
-
----
-
-### 🏆 APEX ACHIEVEMENTS & QUANTIFIABLE IMPACT
-
->**🔬 Academic Publication (2026) — Indian Journal of Technical Education (IJTE)**
-* **The Architecture:** Built a multimodal **React/Flask** platform using LLMs for scalable, automated grading.
-* **The Impact:** Engineered an NLP Semantic Relevance Engine (**spaCy, NLTK**) that matches expert human review consistency.
-* **The Metrics:** Achieved **95.9%** NLP processing accuracy and a **0.70–0.90** Pearson correlation.
-
-<br>
-
->**🏅 HackForge 2.0 (2026) — Apex Innovator & Top-Tier Finisher**
-* **The Architecture:** Spearheaded **Aptivox**, an AI-driven interview platform built against 200+ elite global teams.
-* **The Impact:** Deployed ML and NLP pipelines designed to systematically eliminate human bias in recruitment. 
-* **The Metrics:** Drove an **89% reduction** in hiring latency and a **96% accuracy rate** in skill-matching.
-
----
-
-### ⚙️ ENGINEERING PHILOSOPHY & TRAJECTORY
-
-> Technical Evolution & Career Pathway
-
-1. **Algorithmic Rigor:** Forged a strict foundation in core computational logic, memory optimization, and data structures through intensive **C** and **Python** development.
-
-2. **Client-Side Dominance:** Mastering the complete frontend lifecycle to deliver accessible, highly interactive, and performant user interfaces.
-
-3. **Full-Stack Scaling:** Expanding into the **MERN/PERN ecosystems** to architect secure, horizontally scalable, and end-to-end backend infrastructures.
-
----
-
-### 📈 REAL-TIME TELEMETRY & GITHUB METRICS
-
+<!-- ANIMATED SUBTITLE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=15&pause=1000&color=61DAFB&center=true&vCenter=true&width=600&lines=Initializing+System+Architecture...;Compiling+Lowest-Latency+DOM+Algorithms...;Executing+Full-Stack+Protocols...;Accessing+Mohd+Ali%27s+Live+Telemetry..." alt="System Initialization Terminal" />
-  <br /><br />
-  <img src="https://streak-stats.demolab.com/?user=Mohdali644&theme=tokyonight&hide_border=true" width="495" alt="Commit Streak Analytics" />
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=15&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Crafting+fast%2C+accessible+React+%26+Next.js+interfaces;Scaling+into+end-to-end+MERN+%26+PERN+systems;Published+AI+researcher+%26+hackathon+builder" alt="Typing Animation" />
 </div>
 
+<br/>
+
+<!-- QUICK LINKS -->
+<div align="center">
+  <a href="https://folio-eta-one.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/mohd-ali-dev/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:envied94@gmail.com">
+    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+  </a>
+</div>
+
+<br/>
+
 ---
 
+### ⚡ Tech Stack
+
 <div align="center">
-  <h3>📫 Connect with me</h3>
   <p>
-    <a href="https://folio-eta-one.vercel.app/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/mohd-ali-dev/">LinkedIn</a> ·
-    <a href="https://github.com/Mohdali644">GitHub</a> ·
-    <a href="mailto:envied94@gmail.com">Email</a>
+    <sub><b>LANGUAGES & FRONTEND</b></sub><br/><br/>
+    <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,html,css&theme=dark" alt="Languages and Frontend Stack" />
   </p>
-  <p><strong>Explore my other repos to see my projects in action! ⚡</strong></p>
+  <p>
+    <sub><b>BACKEND, DATABASES & TOOLS</b></sub><br/><br/>
+    <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,py,c,git,github&theme=dark" alt="Backend and Tools Stack" />
+  </p>
+</div>
+
+---
+
+### 🛠️ Featured Builds
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛒 EverBuy — E-Commerce SPA</h4>
+      <p>
+        <code>React</code> <code>Tailwind CSS</code> <code>Context API</code>
+      </p>
+      <p>
+        Component-driven storefront engineered for instant client-side routing, persistent global cart & inventory state, and custom 3D UI interactions.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🐾 Whiskerverse — Data Aggregator</h4>
+      <p>
+        <code>TypeScript</code> <code>Async APIs</code> <code>Frontend</code>
+      </p>
+      <p>
+        API-driven aggregation platform orchestrating concurrent asynchronous data pipelines for a smooth, non-blocking real-time client experience.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎮 Algorithmic Web Engines</h4>
+      <p>
+        <code>JavaScript</code> <code>DOM</code> <code>State Logic</code>
+      </p>
+      <p>
+        State-driven <b>Tic-Tac-Toe</b> and <b>Rock-Paper-Scissors</b> web engines powered by array-based win-state validation and zero-latency DOM updates.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌐 Folio — Developer Portfolio</h4>
+      <p>
+        <code>React</code> <code>UI Motion</code> <code>Vercel</code>
+      </p>
+      <p>
+        Interactive personal showcase highlighting production builds, engineering experiments, and live deployments — <a href="https://folio-eta-one.vercel.app/" target="_blank"><b>visit live site ↗</b></a>.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🏆 Research & Competition Impact
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🔬 Published Author — IJTE (2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/95.9%25-NLP%20Accuracy-0EA5E9?style=flat-square" alt="95.9% NLP Accuracy" />
+        <img src="https://img.shields.io/badge/0.70--0.90-Pearson%20r-6366F1?style=flat-square" alt="0.70-0.90 Pearson r" />
+      </p>
+      <p>
+        Co-authored research in the <i>Indian Journal of Technical Education</i> on a multimodal <b>React + Flask</b> LLM grading platform using a <b>spaCy & NLTK</b> semantic engine that rivals human-reviewer consistency.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🏅 HackForge 2.0 — Top Finisher (2026)</h4>
+      <p>
+        <img src="https://img.shields.io/badge/89%25-Lower%20Latency-10B981?style=flat-square" alt="89% Lower Latency" />
+        <img src="https://img.shields.io/badge/96%25-Skill%20Match-8B5CF6?style=flat-square" alt="96% Skill Match" />
+      </p>
+      <p>
+        Spearheaded <b>Aptivox</b>, an ML/NLP-driven interview platform competing against <b>200+ global teams</b>, built to cut recruitment latency and systematically reduce human bias.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### ⚙️ How I Build
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <h4><code>01</code> Logic First</h4>
+      <p>
+        Grounded in <b>C</b> and <b>Python</b> fundamentals — clean data structures, algorithmic clarity, and memory-conscious code.
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4><code>02</code> Frontend Craft</h4>
+      <p>
+        Owning the full UI lifecycle to ship accessible, responsive, and fast interfaces with <b>React</b> and <b>Next.js</b>.
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h4><code>03</code> Full-Stack Scale</h4>
+      <p>
+        Expanding across <b>MERN & PERN</b> stacks to design secure APIs, reliable schemas, and end-to-end systems.
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 📈 Live Telemetry
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=Mohdali644&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="495" alt="GitHub Streak Stats" />
+  <br/><br/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohdali644&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=6366F1&point=F8FAFC&area=true&hide_border=true" alt="Mohd Ali Contribution Graph" />
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+  <sub><b>Open to frontend & full-stack collaborations — let's build something sharp.</b></sub>
+  <br/><br/>
+  <a href="https://folio-eta-one.vercel.app/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mohd-ali-dev/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Mohdali644">GitHub</a> &nbsp;·&nbsp;
+  <a href="mailto:envied94@gmail.com">Email</a>
+</div>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:1E3A8A,100:0F172A&height=90&section=footer" alt="Footer Wave" />
 </div>
