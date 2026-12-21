@@ -147,7 +147,7 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=Mohdali644&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" width="495" alt="GitHub Streak Stats" />
   <br/><br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohdali644&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=6366F1&point=F8FAFC&area=true&hide_border=true" alt="Mohd Ali Contribution Graph" />
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Mohdali644&theme=tokyo-night&bg_color=0D1117&color=38BDF8&line=6366F1&point=F8FAFC&area=true&hide_border=true" alt="Mohd Ali Contribution Graph" />
 </div>
 
 <br/>
