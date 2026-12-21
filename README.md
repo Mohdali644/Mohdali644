@@ -11,18 +11,13 @@
 <br/>
 
 <!-- QUICK LINKS -->
+<!-- QUICK LINKS -->
 <div align="center">
-  <a href="https://folio-eta-one.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" />
-  </a>
+  <a href="https://folio-eta-one.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/mohd-ali-dev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/mohd-ali-dev/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:envied94@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
-  </a>
+  <a href="mailto:envied94@gmail.com"><img src="https://img.shields.io/badge/Mail-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Mail" /></a>
 </div>
 
 <br/>
