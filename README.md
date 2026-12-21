@@ -78,7 +78,7 @@
         <code>React</code> <code>UI Motion</code> <code>Vercel</code>
       </p>
       <p>
-        Interactive personal showcase highlighting production builds, engineering experiments, and live deployments — <a href="https://folio-eta-one.vercel.app/" target="_blank"><b>visit live site ↗</b></a>.
+        Interactive personal showcase highlighting production builds, engineering experiments, and live deployments.
       </p>
     </td>
   </tr>
