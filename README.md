@@ -11,7 +11,6 @@
 <br/>
 
 <!-- QUICK LINKS -->
-<!-- QUICK LINKS -->
 <div align="center">
   <a href="https://folio-eta-one.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
   &nbsp;
@@ -46,7 +45,7 @@
     <td width="50%" valign="top">
       <h4>🛒 EverBuy — E-Commerce SPA</h4>
       <p>
-        <code>React</code> <code>Tailwind CSS</code> <code>Context API</code>
+        <code>React</code> <code>Tailwind CSS</code> <code>Context API</code> <code>Responsive</code>
       </p>
       <p>
         Component-driven storefront engineered for instant client-side routing, persistent global cart & inventory state, and custom 3D UI interactions.
@@ -55,7 +54,7 @@
     <td width="50%" valign="top">
       <h4>🐾 Whiskerverse — Data Aggregator</h4>
       <p>
-        <code>TypeScript</code> <code>Async APIs</code> <code>Frontend</code>
+        <code>TypeScript</code> <code>Async APIs</code> <code>Frontend</code> <code>UI/UX</code>
       </p>
       <p>
         API-driven aggregation platform orchestrating concurrent asynchronous data pipelines for a smooth, non-blocking real-time client experience.
