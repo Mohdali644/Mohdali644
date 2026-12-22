@@ -63,7 +63,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🌐 Folio — Developer Portfolio</h4>
+      <h4>🌐 PFolio — Developer Portfolio</h4>
       <p>
         <code>React</code> <code>Framer Motion</code> <code>Vercel</code>
       </p>
