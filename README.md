@@ -54,7 +54,7 @@
     <td width="50%" valign="top">
       <h4>🐾 Whiskerverse — Data Aggregator</h4>
       <p>
-        <code>TypeScript</code> <code>Async APIs</code> <code>Frontend</code> <code>UI/UX</code>
+        <code>TypeScript</code> <code>Async APIs</code> <code>UI/UX</code>
       </p>
       <p>
         API-driven aggregation platform orchestrating concurrent asynchronous data pipelines for a smooth, non-blocking real-time client experience.
@@ -63,21 +63,21 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🌐 Folio — Developer Portfolio</h4>
+      <p>
+        <code>React</code> <code>Framer Motion</code> <code>Vercel</code>
+      </p>
+      <p>
+        Interactive personal showcase highlighting production builds, engineering experiments, and live deployments.
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4>🎮 Algorithmic Web Engines</h4>
       <p>
         <code>JavaScript</code> <code>DOM</code> <code>State Logic</code>
       </p>
       <p>
         State-driven <b>Tic-Tac-Toe</b> and <b>Rock-Paper-Scissors</b> web engines powered by array-based win-state validation and zero-latency DOM updates.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🌐 Folio — Developer Portfolio</h4>
-      <p>
-        <code>React</code> <code>UI Motion</code> <code>Vercel</code>
-      </p>
-      <p>
-        Interactive personal showcase highlighting production builds, engineering experiments, and live deployments.
       </p>
     </td>
   </tr>
